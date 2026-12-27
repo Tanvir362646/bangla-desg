@@ -1,0 +1,6 @@
+{
+  "name": "Bengal Dash",
+  "description": "A personalized 3D endless runner through Dhaka, Padma Bridge, the Sundarbans, and Cox's Bazar featuring your face on the runner.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
